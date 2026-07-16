@@ -1,0 +1,9 @@
+{
+  "generated_at": "2026-07-13T01:49:03Z",
+  "public_sanitized": true,
+  "core_rows": 1746,
+  "casebook_rows": 1400,
+  "source_classes": ["community_posts", "ocr_derived_updates", "video_transcript_segments"],
+  "video_lesson_segments": 533,
+  "note": "Public rows contain synthetic IDs, generalized provenance, date-level timestamps, tags, and sanitized summaries only."
+}

@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "updated_at": "2026-07-15",
+  "traders": [
+    {
+      "id": "bj",
+      "display_name": "BJ",
+      "aliases": ["BJ", "BJ CALL"],
+      "strengths": ["macro scripts", "cross-market", "liquidity", "OI/funding/CVD", "SMC execution", "portfolio risk"],
+      "casebook": "references/bj-casebook.jsonl",
+      "evidence_index": "references/bj-evidence-index.jsonl",
+      "retriever": "scripts/retrievers/bj.mjs"
+    },
+    {
+      "id": "yekoi",
+      "display_name": "Yekoi",
+      "aliases": ["Yekoi", "ye.koi"],
+      "strengths": ["Wyckoff", "volume-price", "accumulation/distribution", "supply/demand", "range execution"],
+      "casebook": "references/yekoi-casebook.jsonl",
+      "evidence_index": "references/yekoi-evidence-index.jsonl",
+      "retriever": "scripts/retrievers/yekoi.mjs"
+    },
+    {
+      "id": "fengge",
+      "display_name": "峰哥",
+      "aliases": ["比特币峰哥", "Traderfengge"],
+      "strengths": ["trend", "support/resistance", "channel breaks", "rebound versus reversal", "scenario plans"],
+      "casebook": "references/fengge-casebook.jsonl",
+      "evidence_index": "references/fengge-evidence-index.jsonl",
+      "retriever": "scripts/retrievers/fengge.mjs"
+    }
+  ]
+}

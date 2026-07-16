@@ -1,0 +1,12 @@
+{
+  "generated_at": "2026-07-03T05:27:11Z",
+  "public_sanitized": true,
+  "public_channel_raw_rows_not_bundled": 2664,
+  "public_channel_evidence_rows": 524,
+  "video_summary_rows": 1010,
+  "video_count": 33,
+  "evidence_rows": 1689,
+  "casebook_rows": 600,
+  "source_classes": ["public_channel_posts", "video_summaries", "video_title_metadata"],
+  "note": "Public rows contain synthetic IDs, generalized provenance, date-level timestamps, tags, and sanitized summaries only."
+}

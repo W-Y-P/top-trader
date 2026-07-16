@@ -1,0 +1,4 @@
+interface:
+  display_name: "Top Trader"
+  short_description: "综合多位顶级交易员框架与证据，形成可执行的条件式交易决策"
+  default_prompt: "Use $top-trader to analyze this trade from multiple trader frameworks and produce a risk-bounded consensus plan."
